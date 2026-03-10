@@ -1,9 +1,11 @@
-import { usePage } from '@inertiajs/react';
-
-export default function Welcome() { 
-   
-
+export default function Welcome() {
     return (
-       <><h1>Hello world</h1></>
+        <>
+            <button onClick={() => (window.location.href = '/about')}>
+                About
+            </button>
+
+            <h1 className="text-3xl font-bold underline">Hello world!</h1>
+        </>
     );
 }
